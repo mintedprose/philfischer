@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GETNN9HMZR"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GETNN9HMZR");</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Big Muni Spreads Don’t Mean Big Defaults · Dr. Philip Fischer</title>
+<meta name="description" content="Dr. Philip Fischer provides a novel approach to muni bond spread analysis and concludes that widening spreads do not necessarily imply increased expected default rates.">
+<meta name="author" content="Dr. Philip J. Fischer">
+<link rel="canonical" href="https://drphilipfischer.com/articles/big-muni-spreads-dont-mean-big-defaults/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Big Muni Spreads Don’t Mean Big Defaults · Dr. Philip Fischer">
+<meta property="og:description" content="Dr. Philip Fischer provides a novel approach to muni bond spread analysis and concludes that widening spreads do not necessarily imply increased expected default rates.">
+<meta property="og:image" content="https://drphilipfischer.com/assets/articles/2021/07/eBooleant_P-gina_07.jpg">
+<meta property="og:url" content="https://drphilipfischer.com/articles/big-muni-spreads-dont-mean-big-defaults/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../assets/img/ebooleant-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261229e">
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ac4c85703d8fc4afb7a4c603229274e6"})});</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-in">
+    <a class="wordmark" href="../../">Dr. Philip Fischer</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../../speaking/">Speaking</a>
+      <a href="../../books/">Books</a>
+      <a href="../../articles/" aria-current="page">Articles</a>
+      <a href="../../about/">About</a>
+      <ul class="social social-head"><li><a href="https://www.linkedin.com/in/philipjfischer" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://www.facebook.com/drphilipfischer" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a></li><li><a href="https://x.com/PJFischerPhD" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.63 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCXz87T1hJxecJvtcNn7BaHg" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a></li><li><a href="https://www.instagram.com/drphilipfischer/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.86 5.86 0 0 0-2.13 1.38A5.86 5.86 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.86 5.86 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.86 5.86 0 0 0 2.13-1.38 5.86 5.86 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.13A5.86 5.86 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a></li></ul>
+      <a class="btn btn-primary btn-sm" href="mailto:info@ebooleant.com?subject=Speaking%20Inquiry%20for%20Dr.%20Philip%20Fischer">Book Phil</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<article class="article">
+  <div class="wrap narrow">
+    <p class="art-topic">Topic: <a href="../../articles/?topic=states-munis">States &amp; Munis</a></p>
+    <h1>Big Muni Spreads Don’t Mean Big Defaults</h1>
+    <p class="meta">By Dr. Philip Fischer · Jun 19, 2020 · 4 min read</p>
+    <figure class="art-hero"><img src="../../assets/articles/2021/07/eBooleant_P-gina_07.jpg" alt=""></figure>
+    <div class="art-body">
+<blockquote><em>This article was originally published on eBooleant.com. Join readers who know that significant defaults are rare in the public sector.</em></blockquote><p>Illinois Gov. J.B. Pritzker signed a <a href="https://www.nbcchicago.com/news/local/chicago-politics/pritzker-signs-43b-illinois-budget-reliant-on-federal-grant/2288140/">$43 billion state budget </a>with a huge hole from unfunded pensions and yet to be approved federal funding. Meanwhile the GOs of the state have yields hovering around the 4-5% range, far above the Treasury ten year rate. So the market is thinking default? Not so fast. We are learning to think of yield spreads as more than credit spreads in the COVID-19 era.</p><p>The Muni market response to the COVID-19 pandemic will be the subject to study for many years. Now, however, is not too soon to begin the analysis. It is particularly acute as we may be passing from the first to the second wave of the virus cycle.</p><!--members-only--><h2 id="an-efficient-muni-market">An Efficient Muni Market?</h2><p>The questions of first instance are often related to market returns and implicitly ask whether yield spreads accurately responded to an event. While this is of course important, it implicitly expects a version of informational market efficiency.</p><p>One difficulty is that market efficiency is at best asymptotically obtained. Markets are not informationally efficient in any classical sense as this period again shows. What prices signal when they become highly distorted is far from clear.</p><p>For municipals, traditional methods of relative value such as tax arbitrage are not at work here. One minus the marginal tax rate times the taxable rate is not a good guide to the yield on a tax-exempt bond. And pricing mechanisms are fundamentally altered by Federal Reserve Bank buying behavior.</p><h2 id="are-current-spreads-predictors-of-default">Are Current Spreads Predictors of Default?</h2><p>The aberrant behavior of credit spreads in the COVID age asks whether they reflect higher expectations of default, less liquidity, or issuer specific market segmentation effects. This is particularly important for Munis, a market with few significant defaults for their investor’s “safe money.”</p><p>For municipal bond investors, the question remains – do high municipal credit spreads imply higher expectations of default? We can get some guidance on this matter from a recent National Bureau of Economic Research study entitled <a href="https://www.nber.org/papers/w27168">When Selling Becomes Viral: Disruptions in Debt Markets in the COVID-19 Crisis and the Fed's Response</a>. The authors found, in part, that:</p><p>“The safer end of the credit spectrum experienced significant losses that are hard to fully reconcile with standard default or risk premium channels. Corporate bonds traded at a large discount to their corresponding CDS, and this basis widened most for safer bonds. Liquid bond ETFs traded at a large discount to their NAV, more so for Treasuries, municipal bonds, and investment-grade corporate than high-yield corporate.”</p><h2 id="the-past-is-the-future-with-the-fed">The Past is the Future with the Fed</h2><p>The role of liquidity and the Fed are emerging as significant factors in bond pricing performance. Liquidity or the lack of it replaced solvency as the primary determinant of spread behavior. Safe bonds, i.e. munis, suffered far greater credit spreads than can reasonably be justified by expected default behavior.</p><p>This was hardly the only novelty in bond pricing as the micro market features of the bond market dominated credit risk. One clear example was the cost of trading small lots versus blocks. The normative relationship was inverted as liquidity for larger blocks dried up and costs rose with block size. Nor should we expect a quick reversion to historical spreads. As the authors of the paper Anatomy of a Liquidity Crisis: Corporate Bonds in the COVID-19 Crisis say, “We argue that the Federal Reserve’s actions reflect a new role as market maker of last resort.” <a href="#fn1">[1]</a></p><p>The interpretation of yields spreads is even more complex now with the Fed’s commitment to maintaining liquidity. The authors of another paper, The Corporate Bond Market Reaction to Quantitative Easing During the COVID-19 Pandemic, find that “bond illiquidity measures is consistent with the default risk channel of monetary policy in which the central bank’s commitment to support the credit market enhances overall economic prospect and thus reduces default risk of borrowers.”<a href="#fn2">[2]</a></p><p>Thus, not surprisingly, the Fed lowers default generally. Muni bond market disruptions are not a good signal of future defaults. But this is only part of the COVID-19 problem. How did the muni market respond to the pandemic news? For this we suggest a different approach.</p><p>Look at the behavior of issuer risk aversion. Were issuers willing to accept  the risk of higher leverage in the face of the pandemic?  This is surely the result of many factors, including market acceptance for their bonds. Nevertheless, it introduces a different approach to the risk issue and allows us to ask if the reaction differed by the degree of infection across the states.</p><p>Because of the speed of events, my study here is preliminary in scope. If we look at the number of muni bond issues sold in May of 2020 versus May of 2019, we would expect fewer issues so the percent change is as expected negative. But the size of the reduction is not related to the number of COVID-19 deaths experienced in the state in 2020. See Chart 1.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="../../assets/articles/2021/06/Chart-1-Deaths-vs-Percent-Change-in-Number-of-Issues.JPG" class="kg-image" alt loading="lazy" width="856" height="521"><figcaption>Sources: EMMA and CDC</figcaption></figure><h2 id="conclusion">Conclusion</h2><p>The data so far is limited but consistent with the market responding to the general COVID-19 threat but not to state specific events. In this sense, munis spreads are not signaling new default concerns as much as generalized uncertainty.</p><hr><!--kg-card-begin: html--><p id="fn1">
+[1] O'Hara, Maureen and Zhou, Xing (Alex), <a href="https://ssrn.com/abstract=3615155">Anatomy of a Liquidity Crisis: Corporate Bonds in the COVID-19 Crisis (May 31, 2020). Available at SSRN:</a> p. 17
+</p><!--kg-card-end: html--><!--kg-card-begin: html--><p id="fn2">
+    [2] Nozawa, Yoshio and Qiu, Yancheng, <a href="https://ssrn.com/abstract=3579346">The Corporate Bond Market Reaction to Quantitative Easing During the COVID-19 Pandemic (May 14, 2020). Available at SSRN</a> 
+</p><!--kg-card-end: html--><p></p><p>We hope you enjoyed this article. Please give us your feedback.</p>
+    </div>
+    <aside class="author-box">
+  <img src="../../assets/img/portrait.jpg?v=2" alt="Dr. Philip Fischer" width="96" height="96">
+  <div>
+    <h2>About the author</h2>
+    <p>Dr. Philip Fischer spent his career at the center of financial markets. Today, through eBooleant Consulting LLC, he turns that same discipline on artificial intelligence economics, ethics and human implications.</p>
+    <a class="arrow-link" href="../../about/">Full bio</a>
+  </div>
+</aside>
+  </div>
+</article>
+
+<section class="section tight-top more-on">
+  <div class="wrap">
+    <h2 class="label">More on States &amp; Munis</h2>
+    <div class="cards">
+      <a class="card" href="../../articles/a-quick-take-on-state-finances-waiting-for-godot/">
+        <div class="card-img"><img src="../../assets/articles/thumbs/a-quick-take-on-state-finances-waiting-for-godot.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="card-body"><h3>A Quick Take on State Finances - Waiting for Godot</h3><p>Dr. Philip Fischer gives a quick take on where we are headed in state and local finances. No matter how you cut it, it’s a long slog for the states.</p></div>
+      </a>
+      <a class="card" href="../../articles/dr-philip-fischer-provides-expert-testimony-to-house-ways-and-means-committee-hearing-on-infrastructure/">
+        <div class="card-img"><img src="../../assets/articles/thumbs/dr-philip-fischer-provides-expert-testimony-to-house-ways-and-means-committee-hearing-on-infrastructure.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="card-body"><h3>Expert Testimony to House Ways and Means Committee Hearing on Infrastructure</h3><p>Dr. Philip Fischer was one of the expert witnesses providing testimony at the House Ways and Means Committee Hearing, “Paving the Way for Funding and Financing Infrastructure Investments,” which occurred on Wednesday, January 29, 2020</p></div>
+      </a>
+      <a class="card" href="../../articles/symmetry-2020-and-its-risks-perspectives-on-the-year-ahead/">
+        <div class="card-img"><img src="../../assets/articles/thumbs/symmetry-2020-and-its-risks-perspectives-on-the-year-ahead.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="card-body"><h3>Symmetry 2020 and its Risks: Perspectives on the Year Ahead</h3><p>Welcome to Symmetry in 2020 and its Risks, a special audio presentation from eBooleant Consulting. Dr. Philip Fischer, former head of fixed income and municipal bond strategy for Bank of America, looks beyond the Middle East and finds 2020 to be challenging and uncertain.</p></div>
+      </a>
+    </div>
+    <div class="prev-next narrow"><a href="../../articles/a-quick-take-on-state-finances-waiting-for-godot/">← Previous article</a><a href="../../articles/understanding-the-mmt-curve/">Next article →</a></div>
+  </div>
+</section>
+</main>
+
+<section class="signup-band" id="signup">
+  <div class="wrap">
+    <div class="signup-box">
+      <div>
+        <h2>Get Phil’s occasional notes by email</h2>
+        <p>All things AI &amp; Quantum.</p>
+      </div>
+      <form class="signup-form" action="https://script.google.com/macros/s/AKfycbx-ysro-hn7YaVQu2PzDosGVu6txgHK4fWXU31tWhm3qDcigoK28mnSVT2Co270PrXR2w/exec" method="post" data-source="box" aria-label="Newsletter signup">
+        <input type="email" name="email" placeholder="your@email.com" aria-label="Email address" autocomplete="email" required>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-primary" type="submit">Sign up</button>
+        <p class="signup-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<aside class="signup-pop" id="signup-pop" hidden aria-label="Newsletter signup">
+  <button class="pop-x" type="button" aria-label="Close">&times;</button>
+  <h2>Get Phil’s occasional notes by email</h2>
+  <p>All things AI &amp; Quantum.</p>
+  <form class="signup-form" action="https://script.google.com/macros/s/AKfycbx-ysro-hn7YaVQu2PzDosGVu6txgHK4fWXU31tWhm3qDcigoK28mnSVT2Co270PrXR2w/exec" method="post" data-source="pop-up">
+    <input type="email" name="email" placeholder="your@email.com" aria-label="Email address" autocomplete="email" required>
+    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn btn-primary" type="submit">Sign up</button>
+    <p class="signup-msg" role="status" aria-live="polite"></p>
+  </form>
+</aside>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-main"><a href="mailto:info@ebooleant.com">info@ebooleant.com</a></p>
+    <ul class="social social-foot"><li><a href="https://www.linkedin.com/in/philipjfischer" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://www.facebook.com/drphilipfischer" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a></li><li><a href="https://x.com/PJFischerPhD" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.63 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41z"/></svg></a></li><li><a href="https://www.youtube.com/channel/UCXz87T1hJxecJvtcNn7BaHg" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a></li><li><a href="https://www.instagram.com/drphilipfischer/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.86 5.86 0 0 0-2.13 1.38A5.86 5.86 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.86 5.86 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.86 5.86 0 0 0 2.13-1.38 5.86 5.86 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.13A5.86 5.86 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a></li></ul>
+    <p class="foot-small"><span class="ebool"><img src="../../assets/img/ebooleant-mark.png" alt="" width="20" height="20">eBooleant Consulting LLC</span> · <a href="../../contact/">Contact</a> · <a href="../../privacy/">Privacy</a> · Not investment, tax or financial advice · © <span id="yr">2026</span></p>
+  </div>
+</footer>
+
+<script src="../../assets/js/site.js?v=20261229e"></script>
+</body>
+</html>
