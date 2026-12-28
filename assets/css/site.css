@@ -652,3 +652,6 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 .signup-pop.show{transform:translate(-50%,-50%)}
 .signup-pop h2{font-size:24px}
 @media (max-width:600px){.signup-pop{left:50%;right:auto;bottom:auto;width:calc(100vw - 32px)}}
+/* Dec 28: publisher badge sits under the description so card titles line up */
+.card-body .card-tag-end{margin:14px 0 0;white-space:nowrap}
+@media (max-width:1100px){.card-body .card-tag-end{letter-spacing:.05em;font-size:11px;padding:4px 6px}}

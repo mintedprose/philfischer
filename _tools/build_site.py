@@ -23,7 +23,7 @@ for _a in ARTS:
     _a['html'] = _re.sub(r'(?:<p>(?:&nbsp;|\s)*</p>)?<p><em>Philip J\. Fischer is a finance PhD.*?</p>', '', _a['html'], flags=_re.S)
     _a['html'] = _re.sub(r'<a href="fn#\d+">(\[\d+\])</a>', r'\1', _a['html'])  # dead footnote links from Ghost
     _a['html'] = _re.sub(r'(?:<hr>)?<p>Philip Fischer, a former Wall Street managing director, is the author of.*?</p>', '', _a['html'], flags=_re.S)
-CSS_V = '20261229e'
+CSS_V = '20261228c'
 SITE = 'https://drphilipfischer.com/'
 BOOK_URL = 'https://tinyurl.com/you-are-ais-best-friend'
 MP = 'https://www.mintedprose.com/books/'
@@ -192,15 +192,17 @@ def label(text):
 
 def card(href, img, title, text, more, img_pos='50% 50%', ext=False, tag=''):
     tgt = ' target="_blank" rel="noopener"' if ext else ''
+    tg = f'<span class="card-tag card-tag-end">{tag}</span>' if tag else ''
     im = f'<div class="card-img"><img src="{img}" alt="" loading="lazy" style="object-position:{img_pos}"></div>' if img else ''
+    if img: tag = ''  # badge goes under the description so titles line up
     if '<a ' in text:  # card text holds its own link: card is a div, main link stretched over it
         return f'''      <div class="card card-stretch">
         {im}
-        <div class="card-body">{f'<span class="card-tag">{tag}</span>' if tag else ''}<h3><a class="card-link" href="{href}"{tgt}>{title}</a></h3><p>{text}</p></div>
+        <div class="card-body">{f'<span class="card-tag">{tag}</span>' if tag else ''}<h3><a class="card-link" href="{href}"{tgt}>{title}</a></h3><p>{text}</p>{tg if img else ''}</div>
       </div>'''
     return f'''      <a class="card" href="{href}"{tgt}>
         {im}
-        <div class="card-body">{f'<span class="card-tag">{tag}</span>' if tag else ''}<h3>{title}</h3><p>{text}</p></div>
+        <div class="card-body">{f'<span class="card-tag">{tag}</span>' if tag else ''}<h3>{title}</h3><p>{text}</p>{tg if img else ''}</div>
       </a>'''
 
 
@@ -352,9 +354,9 @@ books = f'''{head('Books', 'Fiction, finance &amp; the future')}
   <div class="wrap">
     {label('Earlier books')}
     <div class="cards book-cards">
-{card(MP + 'julia-and-the-dream-maker.html', '{r}assets/img/cover-julia-and-the-dream-maker.jpg', 'Julia and the Dream Maker', 'A near-future science-fiction thriller in which three graduate students build something far more alive than they intended—exploring AI and machine consciousness, genetic engineering, bioethics, and transhumanism.', 'Learn more', ext=True)}
-{card(MP + 'green-eyes-in-the-amazon.html', '{r}assets/img/cover-green-eyes-in-the-amazon.jpg', 'Green Eyes in the Amazon', 'A science-versus-religion thriller that follows Julia — the first of a new species — into the Amazon, exploring artificial life, bioethics, faith, survival, and the cost of discovery.', 'Learn more', ext=True)}
-{card('https://www.mheducation.com/highered/mhp/product/investing-municipal-bonds-how-balance-risk-reward-success-todays-bond-market', '{r}assets/img/cover-investing-in-municipal-bonds.jpg', 'Investing in Municipal Bonds', 'How to Balance Risk and Reward for Success in Today’s Bond Market. McGraw-Hill, 2013. The book was also published in <a href="https://www.amazon.com.br/dp/7121245604" target="_blank" rel="noopener">Chinese</a>.', 'Learn more', ext=True, tag='Published by McGraw-Hill')}
+{card(MP + 'julia-and-the-dream-maker.html', '{r}assets/img/cover-julia-and-the-dream-maker.jpg', 'Julia and the Dream Maker', 'A near-future science-fiction thriller in which AI, machine consciousness, genetic engineering, and transhumanism propel society to another level.', 'Learn more', ext=True)}
+{card(MP + 'green-eyes-in-the-amazon.html', '{r}assets/img/cover-green-eyes-in-the-amazon.jpg', 'Green Eyes in the Amazon', 'A science-versus-religion thriller in which Julia, the first of a new species, enters the Amazon, where artificial life, faith, and discovery collide.', 'Learn more', ext=True)}
+{card('https://www.mheducation.com/highered/mhp/product/investing-municipal-bonds-how-balance-risk-reward-success-todays-bond-market', '{r}assets/img/cover-investing-in-municipal-bonds.jpg', 'Investing in Municipal Bonds', 'Published by McGraw-Hill, <em>How to Balance Risk and Reward for Success in Today’s Bond Market</em> was widely read on Wall Street and translated into <a href="https://www.amazon.com.br/dp/7121245604" target="_blank" rel="noopener">Chinese</a>.', 'Learn more', ext=True)}
     </div>
   </div>
 </section>
