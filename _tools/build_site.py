@@ -231,7 +231,7 @@ home = f'''<section class="hero">
       <span class="rule" aria-hidden="true"></span>
       <p class="tagline"><span class="tl1">Predicting the future is easier</span> if it’s already here.</p>
       <p>That’s my guiding principle for 2027. It follows directly from the foundational concepts I laid out in my new book, <em class="book-title">You Are AI’s Best Friend From Olives to Algorithms: A Human Guide.</em></p>
-      <p>Extrapolating what we already see in AI is critical to living through.</p>
+      <p>Extrapolating what we already see in AI is critical to living with it.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="{BOOK_MAIL}">Book Phil to speak</a>
         <a class="btn btn-outline" href="{{r}}about/#consulting">Consult on AI &amp; markets</a>
