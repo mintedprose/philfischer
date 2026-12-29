@@ -23,7 +23,7 @@ for _a in ARTS:
     _a['html'] = _re.sub(r'(?:<p>(?:&nbsp;|\s)*</p>)?<p><em>Philip J\. Fischer is a finance PhD.*?</p>', '', _a['html'], flags=_re.S)
     _a['html'] = _re.sub(r'<a href="fn#\d+">(\[\d+\])</a>', r'\1', _a['html'])  # dead footnote links from Ghost
     _a['html'] = _re.sub(r'(?:<hr>)?<p>Philip Fischer, a former Wall Street managing director, is the author of.*?</p>', '', _a['html'], flags=_re.S)
-CSS_V = '20261229c'
+CSS_V = '20261229f'
 SITE = 'https://drphilipfischer.com/'
 BOOK_URL = 'https://tinyurl.com/you-are-ais-best-friend'
 MP = 'https://www.mintedprose.com/books/'
@@ -158,7 +158,8 @@ def page(path, title, desc, body, current=None, og_image='assets/hero.jpg'):
 
 
 def head(title, sub=''):
-    s = f'\n    <p class="page-sub">{sub}</p>' if sub else ''
+    # pages with no subtitle keep an empty line, so the gray box is the same height on every page
+    s = f'\n    <p class="page-sub">{sub}</p>' if sub else '\n    <p class="page-sub" aria-hidden="true">&nbsp;</p>'
     return f'''<section class="page-head">
   <div class="wrap">
     <h1>{title}</h1>{s}
@@ -473,7 +474,7 @@ rows = '\n'.join(f'''      <li class="art-row" data-topic="{TOPIC_SLUG[a['topic'
           <div><h3>{esc(a['title'])}</h3><p class="meta">{esc(a['topic'])} · {nice_date(a['date'])} · {a['minutes']} min read</p><p class="ex">{esc(a['excerpt'])}</p></div>
         </a>
       </li>''' for a in ARTS)
-articles = f'''{head('Articles', f'{len(ARTS)} pieces since {ARTS[-1]["date"][:4]}, newest first')}
+articles = f'''{head('Articles', f'{len(ARTS) + len(EP)} thought pieces since {min(ARTS[-1]["date"][:4], min(e[2][-4:] for e in EP))}, newest first')}
 
 <section class="section tight-top">
   <div class="wrap">
@@ -537,11 +538,12 @@ for i, a in enumerate(ARTS):
 
 # ======================================================== ABOUT
 BBG = 'https://www.bloomberg.com/news/articles/2013-06-06/phil-fischer-to-become-bank-of-america-s-muni-research-head-1-'
-about = f'''{head('About')}
+about = f'''{head('About', 'Decades-long thinker')}
 
 <section class="section tight-top">
   <div class="wrap split">
     <div class="prose">
+      <ul class="about-headline" aria-label="At a glance"><li>Former Wall Street Fixed Income Strategist</li><li>Five Decades of Market Cycles</li><li>Available as a Visiting Strategist</li><li>For Firms That Want Someone Who Has Seen This Before</li></ul>
       <p>Dr. Philip Fischer spent his career at the center of financial markets. As Managing Director, Head of Municipal Bond Research and Indices, and Fixed Income Strategist at Bank of America Merrill Lynch, he advised institutions on some of the market’s most complex questions and built a reputation for rigor over noise.</p>
       <p>Today, through eBooleant Consulting LLC, he turns that same discipline on artificial intelligence economics, ethics and human implications. His organizing principle took shape, of all places, in a Sicilian olive grove, where farmers who had adopted automation across generations had never once let it take charge. AI, he argues, should work the same way: a tool in human hands, never the reverse.</p>
       <p>That conviction runs through his book, <a href="{MP}you-are-ais-best-friend.html" target="_blank" rel="noopener"><em>You Are AI’s Best Friend From Olives to Algorithms: A Human Guide</em></a>, written with Linda Marie Fischer and published by Minted Prose on June 30, 2026. Drawing on travels from Greece to Cuba, China, and Namibia, and on interviews with professionals across fields, it offers not a manual of tactics but a way of deciding what to do in the age of AI.</p>

@@ -664,3 +664,8 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 .ep-date{flex:none;font-size:14px;color:#6b6e76}
 .ep-more{margin-top:40px;font-size:17px}
 @media (max-width:640px){.ep-list li{flex-direction:column;gap:2px}}
+/* Dec 29: gray page header is the same height on every page; on phones long subtitles wrap, so set a floor */
+@media (max-width:640px){.page-head{box-sizing:border-box;min-height:225px}}
+/* Dec 29: Phil's LinkedIn headline, first line of the About text */
+.about-headline{list-style:none;margin:0 0 28px;padding:0 0 0 18px;border-left:3px solid var(--crimson)}
+.about-headline li{font-family:var(--head);font-weight:600;font-size:18px;line-height:1.35;color:var(--ink);padding:5px 0}
