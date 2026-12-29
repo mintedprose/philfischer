@@ -23,13 +23,13 @@ for _a in ARTS:
     _a['html'] = _re.sub(r'(?:<p>(?:&nbsp;|\s)*</p>)?<p><em>Philip J\. Fischer is a finance PhD.*?</p>', '', _a['html'], flags=_re.S)
     _a['html'] = _re.sub(r'<a href="fn#\d+">(\[\d+\])</a>', r'\1', _a['html'])  # dead footnote links from Ghost
     _a['html'] = _re.sub(r'(?:<hr>)?<p>Philip Fischer, a former Wall Street managing director, is the author of.*?</p>', '', _a['html'], flags=_re.S)
-CSS_V = '20261229f'
+CSS_V = '20261229h'
 SITE = 'https://drphilipfischer.com/'
 BOOK_URL = 'https://tinyurl.com/you-are-ais-best-friend'
 MP = 'https://www.mintedprose.com/books/'
 BOOK_MAIL = 'mailto:info@ebooleant.com?subject=Speaking%20Inquiry%20for%20Dr.%20Philip%20Fischer'
 CONSULT_MAIL = 'mailto:info@ebooleant.com?subject=Consulting%20Inquiry%20for%20Dr.%20Philip%20Fischer'
-SIGNUP_LINE = 'All things AI &amp; Quantum.'
+SIGNUP_LINE = 'All things AI &amp; Quantum'
 # Phil's Google Sheet web app (Apps Script inside 'Dr. Philip Fischer – Subscribers')
 SIGNUP_URL = 'https://script.google.com/macros/s/AKfycbx-ysro-hn7YaVQu2PzDosGVu6txgHK4fWXU31tWhm3qDcigoK28mnSVT2Co270PrXR2w/exec'
 METRICOOL = '<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ac4c85703d8fc4afb7a4c603229274e6"})});</script>'
@@ -482,8 +482,8 @@ articles = f'''{head('Articles', f'{len(ARTS) + len(EP)} thought pieces since {m
     <ol class="art-rows">
 {rows}
     </ol>
-    <p class="ep-more">Earlier research: <a href="{{r}}articles/economic-perspectives/"><em>Economic Perspectives</em>, 2010–2013</a> ({len(EP)} issues, PDF)</p>
     <p class="pager" hidden></p>
+    <p class="ep-more">Earlier research: <a href="{{r}}articles/economic-perspectives/"><em>Economic Perspectives</em>, 2010–2013</a> ({len(EP)} issues, PDF)</p>
   </div>
 </section>'''
 page('articles/index.html', 'Articles · Dr. Philip Fischer',

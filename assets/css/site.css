@@ -662,7 +662,8 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 .ep-list a{font-family:var(--head);font-weight:500;font-size:17px}
 .ep-no{display:inline-block;min-width:56px;color:var(--ink);font-weight:600}
 .ep-date{flex:none;font-size:14px;color:#6b6e76}
-.ep-more{margin-top:40px;font-size:17px}
+.ep-more{margin:10px 0 0;font-size:17px}
+.ep-list:last-child{margin-bottom:0}
 @media (max-width:640px){.ep-list li{flex-direction:column;gap:2px}}
 /* Dec 29: gray page header is the same height on every page; on phones long subtitles wrap, so set a floor */
 @media (max-width:640px){.page-head{box-sizing:border-box;min-height:225px}}
