@@ -645,7 +645,7 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 @media (max-width:600px){.signup-pop{right:16px;left:16px;bottom:16px;width:auto}}
 /* Dec 29: reach-out bar lines up with the signup box (same left edge, same type size) */
 .action-band{justify-content:flex-start;gap:14px 56px;padding:28px clamp(22px,4vw,44px)}
-.action-band > a,.action-band > span{font-family:var(--sans);font-size:clamp(22px,2.4vw,27px);font-weight:700;line-height:1.25}
+.action-band > a,.action-band > span{font-family:var(--sans);font-size:clamp(22px,2.4vw,27px);font-weight:700;line-height:1.25;letter-spacing:-.01em}
 .signup-box h2{font-family:var(--sans);font-weight:700;line-height:1.25}
 /* pop-up sits in the middle of the screen over a soft dim */
 .signup-pop{left:50%;top:50%;right:auto;bottom:auto;width:min(480px,calc(100vw - 32px));padding:34px 32px 28px;transform:translate(-50%,-46%);box-shadow:0 0 0 100vmax rgba(3,31,47,.45),0 24px 60px -12px rgba(0,0,0,.5)}
@@ -655,3 +655,12 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 /* Dec 28: publisher badge sits under the description so card titles line up */
 .card-body .card-tag-end{margin:14px 0 0;white-space:nowrap}
 @media (max-width:1100px){.card-body .card-tag-end{letter-spacing:.05em;font-size:11px;padding:4px 6px}}
+/* Dec 29: Economic Perspectives archive (articles/economic-perspectives/) */
+.ep-intro{max-width:720px;color:#3a3b40;margin:0 0 40px}
+.ep-list{list-style:none;margin:0 0 56px;padding:0}
+.ep-list li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:12px 0;border-bottom:1px solid rgba(0,30,50,.1)}
+.ep-list a{font-family:var(--head);font-weight:500;font-size:17px}
+.ep-no{display:inline-block;min-width:56px;color:var(--ink);font-weight:600}
+.ep-date{flex:none;font-size:14px;color:#6b6e76}
+.ep-more{margin-top:40px;font-size:17px}
+@media (max-width:640px){.ep-list li{flex-direction:column;gap:2px}}

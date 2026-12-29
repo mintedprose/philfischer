@@ -23,7 +23,7 @@ for _a in ARTS:
     _a['html'] = _re.sub(r'(?:<p>(?:&nbsp;|\s)*</p>)?<p><em>Philip J\. Fischer is a finance PhD.*?</p>', '', _a['html'], flags=_re.S)
     _a['html'] = _re.sub(r'<a href="fn#\d+">(\[\d+\])</a>', r'\1', _a['html'])  # dead footnote links from Ghost
     _a['html'] = _re.sub(r'(?:<hr>)?<p>Philip Fischer, a former Wall Street managing director, is the author of.*?</p>', '', _a['html'], flags=_re.S)
-CSS_V = '20261228c'
+CSS_V = '20261229c'
 SITE = 'https://drphilipfischer.com/'
 BOOK_URL = 'https://tinyurl.com/you-are-ais-best-friend'
 MP = 'https://www.mintedprose.com/books/'
@@ -253,7 +253,7 @@ home = f'''<section class="hero">
 
 <section class="section">
   <div class="wrap">
-    {label('Start here')}
+    {label('News')}
     <div class="cards">
 {card('{r}speaking/', '{r}assets/img/holographic-ai.jpg', 'Thinking about the Future', 'Science fiction imagines the future; AI increasingly makes it real.', 'Learn more', '50% 18%')}
 {card('{r}books/', '{r}assets/img/olive-branch-hero.png', 'The new book', 'Not threat, not miracle: the real opportunity comes when humans and AI collaborate, each bringing its own strengths.', 'Learn more', '30% 80%')}
@@ -345,7 +345,7 @@ books = f'''{head('Books', 'Fiction, finance &amp; the future')}
         <a class="btn btn-outline" href="{MP}you-are-ais-best-friend.html" target="_blank" rel="noopener">Learn more</a>
         <a class="btn btn-primary" href="{BOOK_URL}" target="_blank" rel="noopener">Buy the book</a>
       </div>
-      <p class="downloads">Download: <a href="{{r}}assets/files/you-are-ais-best-friend-flyer.pdf" target="_blank" rel="noopener">Book flyer (PDF)</a> <span aria-hidden="true">·</span> <span class="soon">Trade sell sheet coming soon</span></p>
+      <p class="downloads">Download: <a href="{{r}}assets/files/you-are-ais-best-friend-flyer.pdf" target="_blank" rel="noopener">Book flyer (PDF)</a> <span aria-hidden="true">·</span> <a href="{{r}}assets/files/you-are-ais-best-friend-trade-sheet.pdf" target="_blank" rel="noopener">Trade sell sheet (PDF)</a></p>
     </div>
   </div>
 </section>
@@ -414,6 +414,56 @@ advisors = f'''{head('For Advisors', 'Be the advisor who’s ahead on AI')}
 if ADVISORS_PAGE: page('advisors/index.html', 'For Advisors · Dr. Philip Fischer',
      'You Are AI’s Best Friend for wealth management teams and family offices: client gifts, events, and bulk orders.', advisors, 'advisors/')
 
+# ======================================================== ECONOMIC PERSPECTIVES (archive of PDFs, 2010–2013)
+EP = [  # (volume, number, date, title); files are assets/files/economic-perspectives/vol-V-no-NN.pdf
+  (1, 1, 'November 14, 2010', 'BABling about Efficiency: Regulation and the Muni Market'),
+  (2, 1, 'March 23, 2011', 'State and Local Pensions: A Taxing Issue'),
+  (2, 2, 'April 19, 2011', 'Flower Bonds Redux: A Sermon on Subsidy Bonds'),
+  (2, 3, 'April 26, 2011', 'The Fed Weighs in on Muni Credit'),
+  (2, 4, 'May 3, 2011', 'Closing Out Tax Season: State Differentials'),
+  (2, 5, 'May 12, 2011', 'A Natural Growth Index'),
+  (2, 6, 'May 24, 2011', 'Unicorn Pricing in Public Pensions'),
+  (2, 7, 'June 8, 2011', 'Rising State Revenue Redux'),
+  (2, 8, 'June 16, 2011', 'Pension Problems Passing?'),
+  (2, 9, 'July 6, 2011', 'Eliminating Tax-Exempt Munis: Can They? Should They?'),
+  (2, 10, 'July 19, 2011', 'Another Look at State Unemployment'),
+  (2, 11, 'July 27, 2011', 'The States: Betwixt and Between'),
+  (2, 12, 'August 1, 2011', 'Now What?'),
+  (2, 13, 'August 15, 2011', 'No Panicked Investors?'),
+  (2, 14, 'September 12, 2011', 'Are Muni Investors So Special?'),
+  (2, 15, 'September 19, 2011', 'Relative Value: A Behavioral Index'),
+  (2, 16, 'October 13, 2011', 'Counting to 250'),
+  (2, 17, 'October 31, 2011', 'The States and the Super Committee'),
+  (2, 18, 'November 14, 2011', 'Social Experiments: The Muni Market'),
+  (2, 19, 'December 5, 2011', 'Rollover Risk Rolling On'),
+  (2, 20, 'December 21, 2011', 'The EU Crisis and the States'),
+  (3, 1, 'January 19, 2012', 'A Snapshot of the Tax Debate'),
+  (3, 2, 'February 21, 2012', 'Handicapping Taxes in 2013'),
+  (3, 3, 'March 10, 2012', 'Missing the Boat on Muni Risk'),
+  (3, 4, 'April 2, 2012', 'Stocks Won’t Solve State Budget Problems'),
+  (3, 5, 'April 30, 2012', 'Trivializing Muni Bankruptcy'),
+  (3, 6, 'June 4, 2012', 'Growth Versus Austerity in US States'),
+  (3, 7, 'July 12, 2012', 'Education, Unemployment, and the States'),
+  (3, 8, 'August 9, 2012', 'Internet Taxation: Over the Fiscal Cliff'),
+  (3, 9, 'September 4, 2012', 'Municipal Defaults: A Non-Systemic Non-Event'),
+  (3, 10, 'October 22, 2012', 'Muni Cheapness and Moral Hazard'),
+  (3, 11, 'December 17, 2012', 'The Blue State Tax Crunch'),
+  (4, 1, 'February 13, 2013', 'Tax Expenditures: Not the Same as Tax Revenue'),
+  (4, 2, 'March 13, 2013', 'Oil and Equality: Fracking Our Way to Independence'),
+]
+_ep_vols = []
+for _v in sorted({e[0] for e in EP}, reverse=True):  # newest first, like the Articles list
+    _items = [e for e in EP if e[0] == _v][::-1]
+    _yrs = sorted({e[2][-4:] for e in _items})
+    _li = '\n'.join(f'        <li><a href="{{r}}assets/files/economic-perspectives/vol-{v}-no-{n:02d}.pdf" target="_blank" rel="noopener"><span class="ep-no">No. {n}</span> {t}</a> <span class="ep-date">{d}</span></li>' for v, n, d, t in _items)
+    _ep_vols.append(f'      <h2 class="label">Volume {_v} · {"–".join(_yrs)}</h2>\n      <ol class="ep-list">\n{_li}\n      </ol>')
+ep_page = (f"{head('Economic Perspectives', f'{len(EP)} research notes by Dr. Philip Fischer, 2010–2013')}\n"
+  '<section class="section tight-top">\n  <div class="wrap">\n'
+  '    <p class="ep-intro">Before AI, Phil wrote <em>Economic Perspectives</em> for eBooleant Consulting: short research notes on municipal bonds, state finances, taxes, and the Fed. Each issue opens as a PDF.</p>\n'
+  + '\n'.join(_ep_vols) + '\n  </div>\n</section>')
+page('articles/economic-perspectives/index.html', 'Economic Perspectives, 2010–2013 · Dr. Philip Fischer',
+     'Economic Perspectives: research notes by Dr. Philip Fischer for eBooleant Consulting on municipal bonds, state finances, taxes, and the Fed, 2010–2013.', ep_page, 'articles/')
+
 # ======================================================== ARTICLES (list)
 chips = '<a class="chip" href="./" data-topic="all">All</a>' + ''.join(
     f'<a class="chip" href="?topic={s}" data-topic="{s}">{esc(n)}</a>' for s, n in TOPICS)
@@ -431,6 +481,7 @@ articles = f'''{head('Articles', f'{len(ARTS)} pieces since {ARTS[-1]["date"][:4
     <ol class="art-rows">
 {rows}
     </ol>
+    <p class="ep-more">Earlier research: <a href="{{r}}articles/economic-perspectives/"><em>Economic Perspectives</em>, 2010–2013</a> ({len(EP)} issues, PDF)</p>
     <p class="pager" hidden></p>
   </div>
 </section>'''
