@@ -134,3 +134,21 @@ document.querySelectorAll('.vid-play').forEach(function (b) {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(align);
   align();
 })();
+
+// Book Phil form (Speaking page): posts to the same Google script as the signup, marked kind=booking
+(function () {
+  var f = document.querySelector('.book-form');
+  if (!f) return;
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var msg = f.querySelector('.book-msg'), btn = f.querySelector('button');
+    if (!f.elements.name.value.trim()) { msg.textContent = 'Please add your name.'; f.elements.name.focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.elements.email.value.trim())) { msg.textContent = 'Please check the email address.'; f.elements.email.focus(); return; }
+    var body = new URLSearchParams(new FormData(f));
+    body.set('kind', 'booking');
+    btn.disabled = true; msg.textContent = 'Sending…';
+    fetch(f.action, { method: 'POST', mode: 'no-cors', body: body })
+      .then(function () { f.classList.add('done'); msg.textContent = 'Thank you! Phil will be in touch soon.'; })
+      .catch(function () { btn.disabled = false; msg.textContent = 'Sorry, that didn’t go through. Please try again, or email info@ebooleant.com.'; });
+  });
+})();

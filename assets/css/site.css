@@ -670,3 +670,21 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 /* Dec 29: Phil's LinkedIn headline, first line of the About text */
 .about-headline{list-style:none;margin:0 0 28px;padding:0 0 0 18px;border-left:3px solid var(--crimson)}
 .about-headline li{font-family:var(--head);font-weight:600;font-size:18px;line-height:1.35;color:var(--ink);padding:5px 0}
+/* Dec 29: Book Phil inquiry form (Speaking page, #book) */
+.book-label{margin-top:56px;scroll-margin-top:96px}
+.book-box{background:var(--band);border-radius:6px;padding:36px clamp(22px,4vw,44px)}
+.book-box h2{font-family:var(--sans);font-weight:700;font-size:clamp(22px,2.4vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 6px;color:var(--ink)}
+.book-lead{margin:0 0 24px;color:#5b6470}
+.book-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}
+.book-form label{display:flex;flex-direction:column;gap:6px;font-family:var(--sans);font-weight:600;font-size:15px;color:var(--ink)}
+.book-form input,.book-form select,.book-form textarea{font:inherit;font-weight:400;font-size:17px;padding:0 14px;height:50px;border:1px solid #AAAAAC;border-radius:8px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
+.book-form textarea{height:auto;padding:12px 14px;resize:vertical}
+.book-form input:focus,.book-form select:focus,.book-form textarea:focus{outline:2px solid var(--purple);outline-offset:1px;border-color:transparent}
+.book-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.book-wide{grid-column:1/-1}
+.book-send{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.book-msg{margin:0;font-size:16px;color:var(--ink)}
+.book-msg:empty{display:none}
+.book-form.done label,.book-form.done button{display:none}
+.book-form.done .book-msg{font-weight:500;font-size:18px}
+@media (max-width:640px){.book-form{grid-template-columns:1fr}.book-send .btn{width:100%}}

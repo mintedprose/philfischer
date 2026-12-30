@@ -23,7 +23,7 @@ for _a in ARTS:
     _a['html'] = _re.sub(r'(?:<p>(?:&nbsp;|\s)*</p>)?<p><em>Philip J\. Fischer is a finance PhD.*?</p>', '', _a['html'], flags=_re.S)
     _a['html'] = _re.sub(r'<a href="fn#\d+">(\[\d+\])</a>', r'\1', _a['html'])  # dead footnote links from Ghost
     _a['html'] = _re.sub(r'(?:<hr>)?<p>Philip Fischer, a former Wall Street managing director, is the author of.*?</p>', '', _a['html'], flags=_re.S)
-CSS_V = '20261229h'
+CSS_V = '20261229j'
 SITE = 'https://drphilipfischer.com/'
 BOOK_URL = 'https://tinyurl.com/you-are-ais-best-friend'
 MP = 'https://www.mintedprose.com/books/'
@@ -100,7 +100,7 @@ def page(path, title, desc, body, current=None, og_image='assets/hero.jpg'):
     <nav class="nav" aria-label="Main">
 {nav}
       {SOCIAL_HEAD}
-      <a class="btn btn-primary btn-sm" href="{BOOK_MAIL}">Book Phil</a>
+      <a class="btn btn-primary btn-sm" href="{r}speaking/#book">Book Phil</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -236,7 +236,7 @@ home = f'''<section class="hero">
       <p>That’s my guiding principle for 2027. It follows directly from the foundational concepts I laid out in my new book, <em class="book-title">You Are AI’s Best Friend From Olives to Algorithms: A Human Guide.</em></p>
       <p>Extrapolating what we already see in AI is critical to living with it.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="{BOOK_MAIL}">Book Phil to speak</a>
+        <a class="btn btn-primary" href="{{r}}speaking/#book">Book Phil to speak</a>
         <a class="btn btn-outline" href="{{r}}about/#consulting">Consult on AI &amp; markets</a>
       </div>
       <a class="arrow-link" href="{{r}}books/">See the book</a>
@@ -325,6 +325,24 @@ speaking = f'''{head('Speaking', 'Where science fiction meets artificial intelli
     <div class="action-band">
       <a href="{{r}}{DATA['brochure']}" target="_blank" rel="noopener">Download the brochure (PDF)</a>
       <span>Book Phil: <a href="{BOOK_MAIL}">info@ebooleant.com</a></span>
+    </div>
+    <div class="book-label" id="book">{label('Speaking inquiries')}</div>
+    <div class="book-box">
+      <h2>Book Phil to speak</h2>
+      <p class="book-lead">Tell us about your event and Phil will get back to you.</p>
+      <form class="book-form" action="{SIGNUP_URL}" method="post" novalidate>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Your name *<input type="text" name="name" autocomplete="name" required></label>
+        <label>Email *<input type="email" name="email" autocomplete="email" required></label>
+        <label>Organization<input type="text" name="org" autocomplete="organization"></label>
+        <label>Event date<input type="text" name="date" placeholder="e.g. June 2027"></label>
+        <label>Location<input type="text" name="location" placeholder="City, or virtual"></label>
+        <label>Audience size<select name="audience"><option value="">Choose one</option><option>Under 50</option><option>50–200</option><option>200–500</option><option>500+</option><option>Not sure yet</option></select></label>
+        <label>Format<select name="format"><option value="">Choose one</option><option>Keynote</option><option>Panel</option><option>Workshop</option><option>Fireside chat</option><option>Virtual</option><option>Other</option></select></label>
+        <label>Budget<select name="budget"><option value="">Choose one</option><option>Under $5,000</option><option>$5,000–$10,000</option><option>$10,000–$20,000</option><option>$20,000+</option><option>Not sure yet</option></select></label>
+        <label class="book-wide">Message<textarea name="message" rows="5" placeholder="Topic, audience, anything else Phil should know"></textarea></label>
+        <div class="book-wide book-send"><button class="btn btn-primary" type="submit">Send inquiry</button><p class="book-msg" role="status" aria-live="polite"></p></div>
+      </form>
     </div>
   </div>
 </section>'''
