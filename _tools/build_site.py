@@ -23,7 +23,7 @@ for _a in ARTS:
     _a['html'] = _re.sub(r'(?:<p>(?:&nbsp;|\s)*</p>)?<p><em>Philip J\. Fischer is a finance PhD.*?</p>', '', _a['html'], flags=_re.S)
     _a['html'] = _re.sub(r'<a href="fn#\d+">(\[\d+\])</a>', r'\1', _a['html'])  # dead footnote links from Ghost
     _a['html'] = _re.sub(r'(?:<hr>)?<p>Philip Fischer, a former Wall Street managing director, is the author of.*?</p>', '', _a['html'], flags=_re.S)
-CSS_V = '20261229j'
+CSS_V = '20261230f'
 SITE = 'https://drphilipfischer.com/'
 BOOK_URL = 'https://tinyurl.com/you-are-ais-best-friend'
 MP = 'https://www.mintedprose.com/books/'
@@ -322,9 +322,18 @@ speaking = f'''{head('Speaking', 'Where science fiction meets artificial intelli
       <li>How can institutions stay human-centered as systems learn and decide?</li>
     </ul>
 
+    {label('Where Phil has spoken')}
+    <div class="cards four spoken">
+      <div class="card plain"><div class="card-body"><p class="spoken-year">2020</p><h3>U.S. House Ways &amp; Means Committee</h3><p>Invited witness, <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=110410" target="_blank" rel="noopener">Paving the Way for Funding and Financing Infrastructure Investments</a></p></div></div>
+      <div class="card plain"><div class="card-body"><p class="spoken-year">2018</p><h3>National Federation of Municipal Analysts</h3><p>Panelist, “The Amazon Effect on Public Finance,” <a href="https://www.nfma.org/assets/documents/education/ac18/ac18program4.pdf" target="_blank" rel="noopener">35th Annual Conference</a>, Coronado, California</p></div></div>
+      <div class="card plain"><div class="card-body"><p class="spoken-year">2015</p><h3>Federal Reserve Bank of Boston</h3><p>Invited speaker, <a href="https://www.bostonfed.org/economic/conf/municipal-finance-2015/speakers/index.htm#fischer" target="_blank" rel="noopener">Municipal Finance Conference</a></p></div></div>
+      <div class="card plain"><div class="card-body"><p class="spoken-year">2004</p><h3>Development Research Center, China</h3><p>Spoke on the potential size of China’s municipal bond market at an event of the State Council’s think tank (<a href="https://web.archive.org/web/20040514201910/https://news.xinhuanet.com/english/2004-04/15/content_1420697.htm" target="_blank" rel="noopener">Xinhua</a>, <a href="https://web.archive.org/web/20050121201933/http://www.chinadaily.com.cn:80/english/doc/2004-04/15/content_323493.htm" target="_blank" rel="noopener">China Daily</a>)</p></div></div>
+    </div>
+    <p class="quoted-in"><span>Interviewed and quoted in</span> <a href="https://web.archive.org/web/20160307165921/http://www.bloomberg.com/news/articles/2013-06-06/phil-fischer-to-become-bank-of-america-s-muni-research-head-1-" target="_blank" rel="noopener">Bloomberg</a> · <a href="https://www.bondbuyer.com/video/muni-spotlight-philip-fischer" target="_blank" rel="noopener">The Bond Buyer</a> · <a href="https://www.risk.net/derivatives/structured-products/1518984/big-interview-philip-fischer" target="_blank" rel="noopener">Risk</a> · <a href="https://web.archive.org/web/20050121201933/http://www.chinadaily.com.cn:80/english/doc/2004-04/15/content_323493.htm" target="_blank" rel="noopener">China Daily</a> · <a href="https://www.forbes.com/councils/forbesfinancecouncil/2021/12/14/15-ways-30-somethings-can-make-faster-progress-on-building-savings/" target="_blank" rel="noopener">Forbes</a></p>
+
     <div class="action-band">
       <a href="{{r}}{DATA['brochure']}" target="_blank" rel="noopener">Download the brochure (PDF)</a>
-      <span>Book Phil: <a href="{BOOK_MAIL}">info@ebooleant.com</a></span>
+      <span>Email Phil: <a href="{BOOK_MAIL}">info@ebooleant.com</a></span>
     </div>
     <div class="book-label" id="book">{label('Speaking inquiries')}</div>
     <div class="book-box">

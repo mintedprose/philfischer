@@ -311,7 +311,7 @@ a.card:hover h3{color:var(--crimson)}
 /* newsletter box, every page */
 .signup-band{padding:0 0 clamp(48px,6vw,72px)}
 .signup-box{background:var(--hero);border-radius:6px;padding:30px clamp(22px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap}
-.signup-box h2{font-size:clamp(22px,2.4vw,27px)}
+.signup-box h2{font-size:clamp(20px,2vw,24px)}
 .signup-box p{color:var(--soft);margin-top:4px}
 .signup-box form{display:flex;gap:12px;flex-wrap:wrap}
 .signup-box input{font:inherit;font-size:17px;height:52px;padding:0 16px;border:1px solid #AAAAAC;border-radius:8px;background:#fff;width:min(320px,100%)}
@@ -608,7 +608,7 @@ main li a.card,main li a.chip{margin:0}
 main .art-row a:not(.btn):not(.arrow-link){padding:20px 0;margin:0;border-radius:0;font-weight:inherit;color:var(--ink)}
 main .art-list a:not(.btn):not(.arrow-link){padding:12px 0;margin:0;border-radius:0;font-weight:inherit;color:var(--ink)}
 /* reach-out bar text matches the signup box heading below it */
-.action-band > span{font-family:var(--sans);font-size:clamp(22px,2.4vw,27px);font-weight:700;color:var(--ink)}
+.action-band > span{font-family:var(--sans);font-size:clamp(20px,2vw,24px);font-weight:700;color:var(--ink)}
 .action-band > span a{font-weight:700}
 .portrait-fig img{height:auto;aspect-ratio:1/1;object-fit:cover}
 /* standard 56px gap above the signup box on every page */
@@ -645,7 +645,7 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 @media (max-width:600px){.signup-pop{right:16px;left:16px;bottom:16px;width:auto}}
 /* Dec 29: reach-out bar lines up with the signup box (same left edge, same type size) */
 .action-band{justify-content:flex-start;gap:14px 56px;padding:28px clamp(22px,4vw,44px)}
-.action-band > a,.action-band > span{font-family:var(--sans);font-size:clamp(22px,2.4vw,27px);font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.action-band > a,.action-band > span{font-family:var(--sans);font-size:clamp(20px,2vw,24px);font-weight:700;line-height:1.25;letter-spacing:-.01em}
 .signup-box h2{font-family:var(--sans);font-weight:700;line-height:1.25}
 /* pop-up sits in the middle of the screen over a soft dim */
 .signup-pop{left:50%;top:50%;right:auto;bottom:auto;width:min(480px,calc(100vw - 32px));padding:34px 32px 28px;transform:translate(-50%,-46%);box-shadow:0 0 0 100vmax rgba(3,31,47,.45),0 24px 60px -12px rgba(0,0,0,.5)}
@@ -673,7 +673,7 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 /* Dec 29: Book Phil inquiry form (Speaking page, #book) */
 .book-label{margin-top:56px;scroll-margin-top:96px}
 .book-box{background:var(--band);border-radius:6px;padding:36px clamp(22px,4vw,44px)}
-.book-box h2{font-family:var(--sans);font-weight:700;font-size:clamp(22px,2.4vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 6px;color:var(--ink)}
+.book-box h2{font-family:var(--sans);font-weight:700;font-size:clamp(20px,2vw,24px);line-height:1.25;letter-spacing:-.01em;margin:0 0 6px;color:var(--ink)}
 .book-lead{margin:0 0 24px;color:#5b6470}
 .book-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}
 .book-form label{display:flex;flex-direction:column;gap:6px;font-family:var(--sans);font-weight:600;font-size:15px;color:var(--ink)}
@@ -688,3 +688,8 @@ main .social li a:not(.btn):not(.arrow-link),main .social li a:not(.btn):not(.ar
 .book-form.done label,.book-form.done button{display:none}
 .book-form.done .book-msg{font-weight:500;font-size:18px}
 @media (max-width:640px){.book-form{grid-template-columns:1fr}.book-send .btn{width:100%}}
+/* Dec 30: Where Phil has spoken (Speaking page) */
+.spoken .spoken-year{flex:none;margin:0 0 6px;font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:.06em;color:#6b6e76}
+.quoted-in{margin:22px 0 56px;font-size:17px;color:#3a3b40}
+.quoted-in span{font-family:var(--head);font-weight:600;color:var(--ink);margin-right:6px}
+.spoken .card-body h3{margin-top:0}
